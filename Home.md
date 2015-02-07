@@ -25,4 +25,4 @@ TODO:
 * build node.js api and communicate with rails (req/res type communication)
 
 ## Disclaimer
-I've build that program just as example of how DDD can be implemented to RoR and play with SOA. 
+I made this code as an example of the some (not all) principles of DDD in RoR. And how RoR can be part of SOA architecture. 
