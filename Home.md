@@ -1,6 +1,6 @@
 # Freight market
 ## Description
-We have market where vessel and cargo owners communicate each other and make deals.
+We have market where vessel owners and cargo owners can communicate each other and make deals.
 Customers put their positions in system.
 There are 2 types of it: 
 * **PositionVessel**
